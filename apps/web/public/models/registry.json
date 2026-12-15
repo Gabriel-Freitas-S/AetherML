@@ -1,6 +1,6 @@
 {
   "_comment": "Espelho de model_registry gerado pelo pipeline AetherML",
-  "active_version": "v2026.50.1",
+  "active_version": "v2026.51.1",
   "iqar_table_version": "CONAMA-491/2018",
   "feature_names_v1": [
     "temperature",
@@ -44,42 +44,42 @@
   "models": {
     "pm25": {
       "onnx_file": "pm25.onnx",
-      "sha256": "6c5dce45e093150cc220317de580c1baf821994e750ad8ba2782a1beb1c58e72",
-      "size_kb": 581.48,
+      "sha256": "4c2a09e63f91f18c901418cd5eba10b2be51afdbd4bc59b3fb28a2789b4b37d7",
+      "size_kb": 605.05,
       "topology_file": "pm25.topology.json",
       "metrics": {
-        "mae": 0.78,
-        "rmse": 1.09,
-        "r2": 0.9133
+        "mae": 0.65,
+        "rmse": 0.88,
+        "r2": 0.8969
       },
-      "version": "v2026.50.1",
-      "promoted_at": "2026-12-07T18:43:41.646522+00:00"
+      "version": "v2026.51.1",
+      "promoted_at": "2026-12-15T00:52:34.607846+00:00"
     },
     "pm10": {
       "onnx_file": "pm10.onnx",
-      "sha256": "54a270e388950c84675568471ced14fb7436510cb7041969d4d2f6b438134706",
-      "size_kb": 587.9,
+      "sha256": "daf3488d394e4cdbcf2a4813b6470a69789ede585537ff62a2c57a5f88921e17",
+      "size_kb": 610.68,
       "topology_file": "pm10.topology.json",
       "metrics": {
-        "mae": 1.21,
-        "rmse": 1.66,
-        "r2": 0.928
+        "mae": 0.88,
+        "rmse": 1.21,
+        "r2": 0.8643
       },
-      "version": "v2026.50.1",
-      "promoted_at": "2026-12-07T18:43:41.646522+00:00"
+      "version": "v2026.51.1",
+      "promoted_at": "2026-12-15T00:52:34.607846+00:00"
     },
     "o3": {
       "onnx_file": "o3.onnx",
-      "sha256": "2fa9fe7614f8a8a8106c6db1e42114a31386e81517d438e11006de0d1da9f777",
-      "size_kb": 590.38,
+      "sha256": "9ca64a930a76cc1cee8b0a73a4294351679ea1e38e5e817703dd9313ac1acc9e",
+      "size_kb": 613.24,
       "topology_file": "o3.topology.json",
       "metrics": {
-        "mae": 2.96,
-        "rmse": 4.33,
-        "r2": 0.9665
+        "mae": 4.13,
+        "rmse": 5.56,
+        "r2": 0.9684
       },
-      "version": "v2026.50.1",
-      "promoted_at": "2026-12-07T18:43:41.646522+00:00"
+      "version": "v2026.51.1",
+      "promoted_at": "2026-12-15T00:52:34.607846+00:00"
     },
     "no2": {
       "onnx_file": "no2.onnx",
@@ -96,16 +96,16 @@
     },
     "so2": {
       "onnx_file": "so2.onnx",
-      "sha256": "1802509db66c31fbb7aae016f216254b25e0e0b7a7afd94962e240085a26cb8e",
-      "size_kb": 592.06,
+      "sha256": "bea4c27d1a1abb189a7f5675a053dc3a4241772964b0d2aaa5c4a2f9b483eb08",
+      "size_kb": 600.59,
       "topology_file": "so2.topology.json",
       "metrics": {
-        "mae": 0.91,
-        "rmse": 1.34,
-        "r2": 0.9002
+        "mae": 0.72,
+        "rmse": 1.05,
+        "r2": 0.9338
       },
-      "version": "v2026.48.1",
-      "promoted_at": "2026-11-23T17:37:54.400608+00:00"
+      "version": "v2026.51.1",
+      "promoted_at": "2026-12-15T00:52:34.607846+00:00"
     }
   },
   "feature_order_version": "v2"
